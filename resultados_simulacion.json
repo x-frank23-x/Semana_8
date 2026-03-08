@@ -1,0 +1,126 @@
+{
+  "resultados": {
+    "A": {
+      "resultados": [
+        {
+          "iteracion": 1,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 2,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 3,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 4,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 5,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        }
+      ]
+    },
+    "B": {
+      "resultados": [
+        {
+          "iteracion": 1,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 2,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 3,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 4,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 5,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        }
+      ]
+    },
+    "C": {
+      "resultados": [
+        {
+          "iteracion": 1,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 2,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 3,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 4,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        },
+        {
+          "iteracion": 5,
+          "\u00e9xito": true,
+          "pasos": 18,
+          "memoria_activada": 18
+        }
+      ]
+    }
+  },
+  "estadisticas": {
+    "A": {
+      "pasos_promedio": 18.0,
+      "pasos_desviacion": 0.0,
+      "tasa_exito": 100.0,
+      "memoria_promedio": 18.0
+    },
+    "B": {
+      "pasos_promedio": 18.0,
+      "pasos_desviacion": 0.0,
+      "tasa_exito": 100.0,
+      "memoria_promedio": 18.0
+    },
+    "C": {
+      "pasos_promedio": 18.0,
+      "pasos_desviacion": 0.0,
+      "tasa_exito": 100.0,
+      "memoria_promedio": 18.0
+    }
+  }
+}
